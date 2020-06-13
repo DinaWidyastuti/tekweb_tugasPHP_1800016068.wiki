@@ -1,6 +1,6 @@
 Tugas kali ini menggunakan program PHP yang mana akan dijalankan di Webserver, untuk itu perlu menggunakan webserver XAMPP, aktifkan terlebih dahulu yang kemudian akan membuat program yang diletakkan di c:\xampp\htdocs.
 
-
+https://github.com/DinaWidyastuti/tekweb_tugasPHP_1800016068/wiki/Tugas-PHP
 
 Soal:
 
